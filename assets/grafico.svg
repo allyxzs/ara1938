@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 398" font-family="sans-serif">
+<rect width="900" height="398" fill="#07090d"/>
+<text x="40" y="48" font-size="28" font-weight="bold" fill="#f8fafc">Food Waste Rescue Planner</text>
+<text x="40" y="96" font-size="17" fill="#cbd5e1">Old fish</text>
+<rect x="300" y="78" width="173" height="24" rx="8" fill="#22d3ee"/>
+<text x="485" y="96" font-size="17" fill="#f8fafc">200.0</text>
+<text x="40" y="140" font-size="17" fill="#cbd5e1">Wilting spinach</text>
+<rect x="300" y="122" width="156" height="24" rx="8" fill="#22d3ee"/>
+<text x="468" y="140" font-size="17" fill="#f8fafc">180.0</text>
+<text x="40" y="184" font-size="17" fill="#cbd5e1">Roast chicken</text>
+<rect x="300" y="166" width="390" height="24" rx="8" fill="#22d3ee"/>
+<text x="702" y="184" font-size="17" fill="#f8fafc">450.0</text>
+<text x="40" y="228" font-size="17" fill="#cbd5e1">Yogurt</text>
+<rect x="300" y="210" width="217" height="24" rx="8" fill="#22d3ee"/>
+<text x="529" y="228" font-size="17" fill="#f8fafc">250.0</text>
+<text x="40" y="272" font-size="17" fill="#cbd5e1">Cooked rice</text>
+<rect x="300" y="254" width="520" height="24" rx="8" fill="#22d3ee"/>
+<text x="832" y="272" font-size="17" fill="#f8fafc">600.0</text>
+<text x="40" y="316" font-size="17" fill="#cbd5e1">Herb stems</text>
+<rect x="300" y="298" width="52" height="24" rx="8" fill="#22d3ee"/>
+<text x="364" y="316" font-size="17" fill="#f8fafc">60.0</text>
+<text x="40" y="360" font-size="17" fill="#cbd5e1">Stale bread</text>
+<rect x="300" y="342" width="260" height="24" rx="8" fill="#22d3ee"/>
+<text x="572" y="360" font-size="17" fill="#f8fafc">300.0</text>
+</svg>
